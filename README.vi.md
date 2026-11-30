@@ -79,6 +79,10 @@ Music Forge **miễn phí**: không có gói trả phí, không mã bản quyề
 - **Nguồn chép sheet & độ chi tiết nốt** - chép sheet từ **Tự động · Vocal · Nhạc · Cả bài**, kèm độ chi tiết **Gọn / Chuẩn / Chi tiết** đánh đổi luyến láy lấy độ dễ đọc.
 - **Hợp âm, tông & tempo** - vòng hợp âm theo nhịp với chế độ nghe kèm: nhạc không lời chạy bên dưới, hợp âm đang phát sáng lên, bấm hợp âm bất kỳ để nhảy đến đúng đoạn.
 - **Sheet nhạc biết tự chơi** - MusicXML khắc ngay trong app; piano chơi đúng từng nốt trên sheet, nốt đang phát sáng lên và trang tự cuộn theo. Tốc độ phát 0.5-1.5× (giữ nguyên cao độ) và zoom.
+- **Hợp âm 7, đổi tông & capo** - trang hợp âm ghi cả hợp âm 7, maj7, sus khi bài thật sự chơi, và hiển thị được vòng hợp âm ở tông khác hoặc theo thế bấm có capo (chỉ đổi tên hợp âm, nhạc phát vẫn ở tông gốc).
+- **Chỉ xử lý một đoạn** - bật **Chỉ xử lý một đoạn** rồi nhập thời điểm bắt đầu và kết thúc để phân tích riêng một phần bài.
+- **Xuất sheet ra PDF** - nút **Xuất PDF** lưu sheet đã khắc thành các trang A4.
+- **Kết quả không mất khi tắt app** - các bài đã xong hiện lại trong danh sách ở lần mở sau, mở xem hoặc chạy lại được. Chạy lại sẽ thay thư mục kết quả cũ.
 - **Hàng chờ nhiều bài** - thêm nhiều file, rồi **Bắt đầu xử lý / Tạm dừng** (bài đang chạy hoàn tất nốt) **/ Dừng hẳn** (huỷ luôn bài đang chạy).
 - **Tạo lại theo tuỳ chọn hiện tại** - tick thêm mục trích xuất rồi bấm ↻ ở bài đã xong, hoặc kéo khung chọn nhiều hàng (Shift cộng, Alt trừ) rồi **Chạy mục đã chọn**.
 - **Dùng MIDI có sẵn** - thả tệp `.mid` vào là app dựng sheet và bản piano nghe thử thẳng từ đó, không cần tách stem.

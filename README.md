@@ -79,6 +79,10 @@ The app **updates itself**: on launch it checks GitHub Releases, and the version
 - **Sheet source & note detail** - transcribe the sheet from **Auto · Vocals · Instrumental · Full mix**, with a **Clean / Balanced / Detailed** note-detail setting that trades ornaments for readability.
 - **Chords, key & tempo** - a beat-aligned chord progression with a play-along view: the instrumental plays underneath, the sounding chord lights up, click any chord to jump there.
 - **Sheet music that plays** - MusicXML engraved in the app; a piano performs exactly the engraved notes while the current note lights up and the page follows. Playback speed 0.5-1.5× (pitch preserved) and zoom.
+- **Sevenths, transpose & capo** - the chord view names 7th, maj7 and sus chords when they are really played, and can show the progression in another key or as capo shapes (names only; the audio keeps its key).
+- **Excerpt only** - switch on **Only process an excerpt** and give a start and end time to analyze just one part of a song.
+- **Sheet to PDF** - **Export PDF** saves the engraved sheet as A4 pages.
+- **Results stay in the list** - finished analyses are listed again the next time you open the app, so you can reopen or re-run them. Re-running replaces the earlier result folder.
 - **Multi-track queue** - add many files, then **Start queue / Pause** (the current track finishes) **/ Stop** (cancels it).
 - **Re-run with current options** - tick more extractions and press ↻ on a finished track, or drag a box over several rows (Shift adds, Alt removes) and **Re-run selected**.
 - **Bring your own MIDI** - drop in a `.mid` file and the app builds the sheet and piano preview straight from it, no stem split needed.
