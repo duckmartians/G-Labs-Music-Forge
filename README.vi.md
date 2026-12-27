@@ -72,7 +72,7 @@ Music Forge **miễn phí**: không có gói trả phí, không mã bản quyề
 
 ## Tính năng
 
-![G-Labs Music Forge](docs/screenshots/01-main.png)
+![G-Labs Music Forge](docs/screenshots/vi/cover.webp)
 
 - **Tách stem & nhạc không lời** - Demucs tách vocal / trống / bass / nhạc cụ khác. Bản nhạc không lời tạo bằng cách trừ vocal khỏi bản gốc, nên phần nhạc giữ nguyên chất lượng. Bật **Giữ đủ các stem** để lấy thêm trống, bass và nhạc cụ khác.
 - **Giai điệu → MIDI** - basic-pitch chép giai điệu hát thành một dòng lead một bè (`melody.mid`). Cổng năng lượng vocal chặn tiếng sót sau tách sinh nốt "ma" ở những đoạn không ai hát.
@@ -96,25 +96,25 @@ Music Forge **miễn phí**: không có gói trả phí, không mã bản quyề
 
 ### 🎛 Cửa sổ chính - thêm bài &amp; hàng chờ
 
-![Hàng chờ đang chạy](docs/screenshots/05-queue-running.png)
+![Hàng chờ đang chạy](docs/screenshots/vi/queue.webp)
 
 Thêm bài ở bên trái, chọn **Trích xuất gì**, các bài sẽ vào **Các bản phân tích**. Mỗi hàng hiện bước đang chạy (giải mã, tách stem, chép giai điệu, khắc sheet…) và tiến độ. Từ mỗi hàng bạn có thể xem kết quả, mở thư mục, tạo lại theo tuỳ chọn hiện tại, huỷ hoặc xoá khỏi danh sách. **Nhật ký hoạt động** sao chép hoặc xuất ra được, còn **Cài đặt** chứa thư mục kết quả.
 
 ### 🎧 Nghe thử
 
-![Nghe thử](docs/screenshots/02-listen.png)
+![Nghe thử](docs/screenshots/vi/listen.webp)
 
 Nghe nhạc không lời, vocal và (nếu giữ) trống, bass, nhạc cụ khác, kèm nút tải từng tệp và bản piano nghe thử giai điệu.
 
 ### 🎸 Hợp âm
 
-![Hợp âm](docs/screenshots/03-chords.png)
+![Hợp âm](docs/screenshots/vi/chords.webp)
 
 Tông, tempo và vòng hợp âm theo nhịp. Bấm **Nghe theo hợp âm**: nhạc không lời phát, hợp âm đang chơi sáng lên, bấm hợp âm bất kỳ để nhảy đến đoạn đó.
 
 ### 🎼 Sheet nhạc
 
-![Sheet nhạc](docs/screenshots/04-sheet.png)
+![Sheet nhạc](docs/screenshots/vi/sheet.webp)
 
 Bản MusicXML đã khắc. **Nghe thử sheet này** cho piano chơi đúng những gì được viết, có chỉnh tốc độ (0.5×-1.5×) và zoom. Bản chép là bản phác thảo có chủ đích - hãy xem như nháp để chỉnh tiếp, chưa phải sheet hoàn chỉnh.
 

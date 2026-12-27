@@ -72,7 +72,7 @@ The app **updates itself**: on launch it checks GitHub Releases, and the version
 
 ## Features
 
-![G-Labs Music Forge](docs/screenshots/01-main.png)
+![G-Labs Music Forge](docs/screenshots/en/cover.webp)
 
 - **Stem split & instrumental** - Demucs separates vocals / drums / bass / other. The instrumental is made by subtracting the vocals from the original, so the backing track keeps full quality. Turn on **Keep every stem** to also get drums, bass and other.
 - **Melody → MIDI** - basic-pitch transcribes the sung melody into a single lead line (`melody.mid`). A vocal-energy gate stops separation bleed from creating phantom notes where nobody sings.
@@ -96,25 +96,25 @@ The app **updates itself**: on launch it checks GitHub Releases, and the version
 
 ### 🎛 Main window - add tracks &amp; the queue
 
-![Queue running](docs/screenshots/05-queue-running.png)
+![Queue running](docs/screenshots/en/queue.webp)
 
 Add tracks on the left, set **What to extract**, and the tracks land in **Analyses**. Each row shows its stage (decoding, splitting stems, transcribing melody, engraving the sheet…) and progress. From a row you can open results, open its folder, re-run it with the current options, cancel or remove it. The **Activity log** can be copied or exported, and **Settings** holds the results folder.
 
 ### 🎧 Listen
 
-![Listen](docs/screenshots/02-listen.png)
+![Listen](docs/screenshots/en/listen.webp)
 
 Play the instrumental, vocals and (if kept) drums, bass and other instruments, with a download button for each file and the melody piano preview.
 
 ### 🎸 Chords
 
-![Chords](docs/screenshots/03-chords.png)
+![Chords](docs/screenshots/en/chords.webp)
 
 Key, tempo and the beat-aligned chord progression. Press **Play along**: the instrumental plays, the chord being played lights up, and clicking any chord jumps to that part of the song.
 
 ### 🎼 Sheet music
 
-![Sheet music](docs/screenshots/04-sheet.png)
+![Sheet music](docs/screenshots/en/sheet.webp)
 
 The engraved MusicXML score. **Play this sheet** has a piano perform exactly what's written, with speed (0.5×-1.5×) and zoom controls. The transcription is a sketch by design - treat it as a draft to refine, not a finished score.
 
