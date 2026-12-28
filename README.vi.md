@@ -1,6 +1,6 @@
-<h1 align="center">G-Labs Music Forge</h1>
+<h1 align="center">G-Labs Music Forge: Tách nhạc không lời, stems, MIDI, sheet nhạc</h1>
 
-<p align="center"><b>Ứng dụng desktop miễn phí biến một bài hát thành nhạc không lời, stems, MIDI giai điệu, hợp âm/tông/tempo và sheet nhạc phát được - xử lý offline hoàn toàn trên máy của bạn.</b></p>
+<p align="center"><b>Biến một bài hát thành nhạc không lời, stems, MIDI giai điệu, hợp âm và sheet nhạc - xử lý hoàn toàn trên máy bạn.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -8,15 +8,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="G-Labs Music Forge: Tải về Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="G-Labs Music Forge: Tải về Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/music-forge/"><img alt="Trang web" src="https://img.shields.io/badge/Trang%20web-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/music-forge/"><img alt="G-Labs Music Forge - Tách nhạc không lời, stems, MIDI, sheet nhạc" src="docs/screenshots/vi/cover.webp" width="860"></a></p>
+
+Ứng dụng miễn phí biến một bài hát thành nhạc không lời, stems, MIDI giai điệu, hợp âm/tông/tempo và sheet nhạc phát được. Phân tích offline trên máy, không cần tài khoản.
+
+**Hướng dẫn đầy đủ, ảnh và video: [duckspace.net/music-forge](https://duckspace.net/music-forge/)**
 
 ---
 
-## Cài đặt
+## Bắt đầu
 
-### Bước 1 - Chọn đúng bản cho máy của bạn
+### Tải về
 
 Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest)**, rồi chọn tệp theo đúng máy:
 
@@ -27,7 +34,7 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 
 > **Chưa có bản cho Mac chip Intel.** Bản arm64 sẽ không mở được trên máy Intel.
 
-### Bước 2 - Cài đặt
+### Cài đặt
 
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
@@ -35,7 +42,7 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 1. Mở tệp **`G-Labs-Music-Forge-setup.exe`** vừa tải.
 2. Bộ cài đã ký số, nhà phát hành **DUCKMARTIANS**. Nếu bản mới vẫn hiện bảng **"Windows protected your PC"** (SmartScreen), kiểm tra nhà phát hành là DUCKMARTIANS rồi bấm **More info** → **Run anyway**.
 3. Làm theo trình cài đặt. Bạn có thể đổi thư mục cài nếu muốn.
-4. Mở app từ **Start Menu** hoặc lối tắt trên **Desktop**.
+4. Mở ứng dụng từ **Start Menu** hoặc lối tắt trên **Desktop**.
 
 </details>
 
@@ -43,106 +50,93 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 <summary><b>🍎 Trên macOS</b></summary>
 
 1. Mở tệp **`.dmg`** vừa tải, rồi **kéo biểu tượng G-Labs Music Forge thả vào thư mục Applications**.
-2. Vào **Applications**, **bấm chuột phải** (hoặc giữ Control rồi bấm) lên **G-Labs Music Forge** → chọn **Open** → bấm **Open** lần nữa ở hộp xác nhận. *(App chưa được Apple ký nên phải mở kiểu này ở **lần đầu**; những lần sau mở bình thường như mọi app.)*
+2. Vào **Applications**, **bấm chuột phải** (hoặc giữ Control rồi bấm) lên **G-Labs Music Forge** → chọn **Open** → bấm **Open** lần nữa ở hộp xác nhận. *(Ứng dụng chưa được Apple ký nên phải mở kiểu này ở **lần đầu**; những lần sau mở bình thường như mọi ứng dụng.)*
 3. Nếu macOS báo **"bị hỏng / không thể mở"** hoặc không thấy nút Open, mở **Terminal** và dán lệnh sau rồi Enter:
    ```bash
    xattr -dr com.apple.quarantine "/Applications/G-Labs Music Forge.app"
    ```
-   Sau đó mở lại app.
+   Sau đó mở lại ứng dụng.
 
 </details>
 
-### Bước 3 - Không cần tài khoản
+### Các bước đầu tiên
 
-Music Forge **miễn phí**: không có gói trả phí, không mã bản quyền, không cần đăng nhập. Mô hình AI (Demucs, basic-pitch) và FFmpeg đã nằm sẵn trong bộ cài, nên không phải cài Python hay FFmpeg, và việc phân tích chạy được cả khi không có Internet.
-
-Ứng dụng **tự cập nhật**: khi khởi động nó kiểm tra GitHub Releases, và huy hiệu phiên bản cho phép tải bản mới ngay trong app. Trên Windows trình cài đặt sẽ chạy rồi mở lại app; trên macOS app đóng lại và mở tệp `.dmg` mới - kéo app vào Applications để thay bản cũ, rồi mở lại.
-
----
-
-## Lần chạy đầu tiên
-
-1. **Mở ứng dụng.** Chấm engine trên thanh tiêu đề chuyển xanh khi engine phân tích đã sẵn sàng.
-2. **Thêm bản nhạc** - kéo thả hoặc bấm **Chọn file**: file nhạc (MP3, WAV, M4A, AAC, FLAC, OGG, OPUS, WEBM, AIFF, WMA) hoặc MIDI (`.mid`, `.midi`). Thêm được nhiều file cùng lúc.
-3. **Chọn trích xuất gì** - Nhạc không lời & vocal, Giai điệu → MIDI, Hợp âm, tông & tempo, Sheet nhạc; chọn nguồn chép sheet và độ chi tiết nốt.
-4. Bấm **Bắt đầu xử lý** và theo dõi tiến độ từng bài ở **Các bản phân tích**.
-5. Khi bài báo **Xong**, bấm **Xem kết quả** để nghe thử, nghe theo hợp âm, phát sheet, hoặc mở thư mục rồi kéo tệp thẳng vào DAW.
+1. **Thả bài hát vào** - Kéo thả hoặc bấm để chọn một hay nhiều tệp: MP3, WAV, M4A, FLAC… hoặc MIDI.
+2. **Chọn thứ cần trích** - Bật những mục cần: nhạc không lời &amp; vocal, giai điệu → MIDI, hợp âm/tông/tempo, sheet nhạc; chọn nguồn chép sheet và độ chi tiết rồi bấm Bắt đầu xử lý.
+3. **Mở kết quả** - Nghe từng stem, xem hợp âm chạy theo nhạc, phát sheet, hoặc mở thư mục kết quả để kéo tệp vào DAW.
 
 ---
 
 ## Tính năng
 
-![G-Labs Music Forge](docs/screenshots/vi/cover.webp)
+Dành cho quy trình làm nhạc AI: giữ phần nhạc bạn ưng, bỏ phần lời chưa ưng và lấy "ADN âm nhạc" của bài để viết tiếp.
 
-- **Tách stem & nhạc không lời** - Demucs tách vocal / trống / bass / nhạc cụ khác. Bản nhạc không lời tạo bằng cách trừ vocal khỏi bản gốc, nên phần nhạc giữ nguyên chất lượng. Bật **Giữ đủ các stem** để lấy thêm trống, bass và nhạc cụ khác.
-- **Giai điệu → MIDI** - basic-pitch chép giai điệu hát thành một dòng lead một bè (`melody.mid`). Cổng năng lượng vocal chặn tiếng sót sau tách sinh nốt "ma" ở những đoạn không ai hát.
-- **Nguồn chép sheet & độ chi tiết nốt** - chép sheet từ **Tự động · Vocal · Nhạc · Cả bài**, kèm độ chi tiết **Gọn / Chuẩn / Chi tiết** đánh đổi luyến láy lấy độ dễ đọc.
-- **Hợp âm, tông & tempo** - vòng hợp âm theo nhịp với chế độ nghe kèm: nhạc không lời chạy bên dưới, hợp âm đang phát sáng lên, bấm hợp âm bất kỳ để nhảy đến đúng đoạn.
-- **Sheet nhạc biết tự chơi** - MusicXML khắc ngay trong app; piano chơi đúng từng nốt trên sheet, nốt đang phát sáng lên và trang tự cuộn theo. Tốc độ phát 0.5-1.5× (giữ nguyên cao độ) và zoom.
-- **Hợp âm 7, đổi tông & capo** - trang hợp âm ghi cả hợp âm 7, maj7, sus khi bài thật sự chơi, và hiển thị được vòng hợp âm ở tông khác hoặc theo thế bấm có capo (chỉ đổi tên hợp âm, nhạc phát vẫn ở tông gốc).
-- **Chỉ xử lý một đoạn** - bật **Chỉ xử lý một đoạn** rồi nhập thời điểm bắt đầu và kết thúc để phân tích riêng một phần bài.
-- **Xuất sheet ra PDF** - nút **Xuất PDF** lưu sheet đã khắc thành các trang A4.
-- **Kết quả không mất khi tắt app** - các bài đã xong hiện lại trong danh sách ở lần mở sau, mở xem hoặc chạy lại được. Chạy lại sẽ thay thư mục kết quả cũ.
-- **Hàng chờ nhiều bài** - thêm nhiều file, rồi **Bắt đầu xử lý / Tạm dừng** (bài đang chạy hoàn tất nốt) **/ Dừng hẳn** (huỷ luôn bài đang chạy).
-- **Tạo lại theo tuỳ chọn hiện tại** - tick thêm mục trích xuất rồi bấm ↻ ở bài đã xong, hoặc kéo khung chọn nhiều hàng (Shift cộng, Alt trừ) rồi **Chạy mục đã chọn**.
-- **Dùng MIDI có sẵn** - thả tệp `.mid` vào là app dựng sheet và bản piano nghe thử thẳng từ đó, không cần tách stem.
-- **Kết quả sẵn cho DAW** - mỗi bài một thư mục gồm MP3 nhạc không lời/stems, `melody.mid`, `sheet.mid` đã quantize, `sheet.musicxml`, `chords.json` và bản piano nghe thử MP3.
-- **Cục bộ & riêng tư** - mọi thứ chạy trên máy bạn, không tải gì lên. Mạng chỉ dùng để kiểm tra bản cập nhật.
-- **6 ngôn ngữ** - English, Tiếng Việt, 简体中文, Español, العربية (phải sang trái), Русский.
+### Tách stem &amp; nhạc không lời
 
----
+Tách vocal, trống, bass và nhạc cụ khác bằng Demucs. Bản nhạc không lời được tạo bằng cách trừ vocal khỏi bản gốc nên phần nhạc giữ nguyên chất lượng; bật "Giữ đủ các stem" nếu cần thêm cả trống, bass và nhạc cụ khác.
 
-## Các trang
+<img alt="G-Labs Music Forge: Tách stem &amp; nhạc không lời" src="docs/screenshots/vi/listen.webp" width="760">
 
-### 🎛 Cửa sổ chính - thêm bài &amp; hàng chờ
+### Giai điệu → MIDI
 
-![Hàng chờ đang chạy](docs/screenshots/vi/queue.webp)
+Chép giai điệu hát thành một bè lead (`melody.mid`) bằng basic-pitch. Bộ lọc theo năng lượng giọng hát chặn phần tiếng nhạc còn sót sau khi tách, tránh sinh nốt "ma" ở đoạn không ai hát.
 
-Thêm bài ở bên trái, chọn **Trích xuất gì**, các bài sẽ vào **Các bản phân tích**. Mỗi hàng hiện bước đang chạy (giải mã, tách stem, chép giai điệu, khắc sheet…) và tiến độ. Từ mỗi hàng bạn có thể xem kết quả, mở thư mục, tạo lại theo tuỳ chọn hiện tại, huỷ hoặc xoá khỏi danh sách. **Nhật ký hoạt động** sao chép hoặc xuất ra được, còn **Cài đặt** chứa thư mục kết quả.
+### Nguồn chép sheet &amp; độ chi tiết
 
-### 🎧 Nghe thử
+Chọn nguồn chép: Tự động, Vocal, Nhạc hoặc Cả bài; độ chi tiết nốt Gọn / Chuẩn / Chi tiết giúp cân giữa luyến láy và độ dễ đọc.
 
-![Nghe thử](docs/screenshots/vi/listen.webp)
+<img alt="G-Labs Music Forge: Nguồn chép sheet &amp; độ chi tiết" src="docs/screenshots/vi/main.webp" width="760">
 
-Nghe nhạc không lời, vocal và (nếu giữ) trống, bass, nhạc cụ khác, kèm nút tải từng tệp và bản piano nghe thử giai điệu.
+### Hợp âm, tông &amp; tempo
 
-### 🎸 Hợp âm
+Vòng hợp âm theo từng nhịp, kèm tông và tempo. Phát cùng nhạc không lời: hợp âm đang vang sẽ sáng lên, bấm hợp âm bất kỳ để nhảy đến đúng đoạn đó.
 
-![Hợp âm](docs/screenshots/vi/chords.webp)
+<img alt="G-Labs Music Forge: Hợp âm, tông &amp; tempo" src="docs/screenshots/vi/chords.webp" width="760">
 
-Tông, tempo và vòng hợp âm theo nhịp. Bấm **Nghe theo hợp âm**: nhạc không lời phát, hợp âm đang chơi sáng lên, bấm hợp âm bất kỳ để nhảy đến đoạn đó.
+### Sheet nhạc tự chơi
 
-### 🎼 Sheet nhạc
+MusicXML hiển thị ngay trong ứng dụng. Bấm phát là piano chơi đúng từng nốt trên sheet, nốt đang phát sáng lên và trang tự cuộn theo; chỉnh tốc độ 0,5-1,5× mà vẫn giữ nguyên cao độ, có zoom.
 
-![Sheet nhạc](docs/screenshots/vi/sheet.webp)
+<img alt="G-Labs Music Forge: Sheet nhạc tự chơi" src="docs/screenshots/vi/sheet.webp" width="760">
 
-Bản MusicXML đã khắc. **Nghe thử sheet này** cho piano chơi đúng những gì được viết, có chỉnh tốc độ (0.5×-1.5×) và zoom. Bản chép là bản phác thảo có chủ đích - hãy xem như nháp để chỉnh tiếp, chưa phải sheet hoàn chỉnh.
+### Hàng chờ nhiều bài
 
-### 📁 Tệp
+Thêm nhiều tệp một lượt rồi Bắt đầu xử lý / Tạm dừng (bài đang chạy làm nốt) / Dừng hẳn. Có thể tick thêm mục cần trích rồi chạy lại bài đã xong, hoặc kéo khung chọn nhiều hàng để chạy lại cả loạt.
 
-Mọi tệp đầu ra của bài (MP3, `melody.mid`, `sheet.mid`, `sheet.musicxml`, `chords.json`) kèm nút **Tải về** và **Hiện trong thư mục**.
+<img alt="G-Labs Music Forge: Hàng chờ nhiều bài" src="docs/screenshots/vi/queue.webp" width="760">
 
-### 🌐 Ngôn ngữ
+### Kết quả sẵn cho DAW
 
-![Tiếng Ả Rập (RTL)](docs/screenshots/06-rtl-arabic.png)
+Mỗi bài một thư mục: MP3 nhạc không lời và stems, `melody.mid`, `sheet.mid` đã quantize, `sheet.musicxml`, `chords.json` và bản piano nghe thử. Mặc định lưu ở `Documents/G-Labs Music Forge`.
 
-Đổi ngôn ngữ giao diện bất kỳ lúc nào; tiếng Ả Rập dùng bố cục phải sang trái đầy đủ.
+### Nhập MIDI có sẵn
+
+Thả tệp `.mid` vào để ứng dụng dựng sheet nhạc và bản piano nghe thử từ chính MIDI đó, không cần tách stem.
 
 ---
 
-## Cách hoạt động
+## Miễn phí
 
-```
-bài hát.mp3 ──► giải mã ──► hợp âm/tông/tempo (chroma + Viterbi)
-                    │
-                    ├──► Demucs tách stem ──► nhạc không lời = bản gốc − vocal
-                    │
-                    └──► basic-pitch (ONNX) ──► melody.mid ──► quantize ──► sheet.musicxml
-                                                        └──► piano nghe thử (render từ bản ĐÃ
-                                                             quantize - nghe gì thấy nấy trên sheet)
-```
+Không gói, không mã bản quyền, không đăng nhập. Mô hình tách stem và chép giai điệu cùng FFmpeg đã đóng gói sẵn trong bộ cài, nên phân tích chạy được ngay cả khi không có mạng.
 
-Đoạn rap vốn dĩ chép ra dày nốt; độ chi tiết **Gọn** hợp nhất ở đó.
+- Không giới hạn số bài
+- Phân tích offline trên máy
+- Không cần cài Python hay FFmpeg
+- Tự kiểm tra và cài bản mới từ GitHub ngay trong ứng dụng
+
+---
+
+## Yêu cầu và thông tin
+
+| | |
+|---|---|
+| **Hệ điều hành** | Windows 64-bit (x64) · macOS Apple Silicon. Chưa có bản cho Mac Intel. |
+| **Đã kèm sẵn** | Mô hình AI (Demucs, basic-pitch) và FFmpeg - không cần cài thêm gì |
+| **Tăng tốc** | Mac Apple Silicon tách stem bằng GPU (MPS); Windows chạy bằng CPU |
+| **Mạng** | Không cần cho việc phân tích; chỉ dùng để kiểm tra bản cập nhật |
+| **Ngôn ngữ** | English, Tiếng Việt, 简体中文, Español, Русский, العربية |
+| **Phiên bản** | [Xem bản mới nhất trên GitHub](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest) · ứng dụng tự cập nhật |
+| **Lưu ý khi cài** | Bản macOS chưa ký: lần đầu chuột phải vào ứng dụng → *Open*, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/G-Labs Music Forge.app"`. |
 
 ---
 
@@ -167,8 +161,58 @@ bài hát.mp3 ──► giải mã ──► hợp âm/tông/tempo (chroma + Vit
 
 **Windows hiện bảng "Windows protected your PC"** - bộ cài đã ký số DUCKMARTIANS, nhưng SmartScreen vẫn có thể cảnh báo với bản vừa phát hành. Kiểm tra nhà phát hành là DUCKMARTIANS rồi bấm **More info → Run anyway**.
 
-**macOS báo ứng dụng bị hỏng / không mở được** - app chưa được Apple ký. Chuột phải → **Open** ở lần đầu, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/G-Labs Music Forge.app"`.
+**macOS báo ứng dụng bị hỏng / không mở được** - ứng dụng chưa được Apple ký. Chuột phải → **Open** ở lần đầu, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/G-Labs Music Forge.app"`.
 
 **Bản cập nhật không cài được** - tải bản mới nhất thủ công từ [Releases](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest).
 
 > Bạn chịu trách nhiệm về quyền sử dụng bài hát mình xử lý và cách dùng kết quả.
+
+---
+
+## Câu hỏi thường gặp
+
+**Có mất phí không?**<br>
+Không. Music Forge miễn phí, không có gói trả phí, không cần tài khoản hay mã bản quyền.
+
+**Có cần Internet không?**<br>
+Không cho việc phân tích - mô hình AI và FFmpeg đã nằm trong bộ cài. Ứng dụng chỉ dùng mạng để kiểm tra bản mới trên GitHub.
+
+**Bài hát của tôi có bị tải lên đâu không?**<br>
+Không. Mọi bước giải mã, tách stem, chép giai điệu, nhận hợp âm đều chạy trên máy bạn; kết quả lưu ở `Documents/G-Labs Music Forge` (đổi được trong Cài đặt). Xem thêm [Chính sách quyền riêng tư](https://duckspace.net/privacy.html#vi).
+
+**Sheet nhạc có chính xác 100% không?**<br>
+Không. Bản chép được làm ở mức phác thảo - hãy xem như bản nháp để chỉnh tiếp. Đoạn rap thường chép ra rất dày nốt; khi đó nên chọn độ chi tiết "Gọn".
+
+**Xuất ra những định dạng nào?**<br>
+MP3 (nhạc không lời, vocal, stems), MIDI (`melody.mid`, `sheet.mid`), MusicXML (`sheet.musicxml`) và `chords.json`.
+
+**Mac Intel dùng được không?**<br>
+Chưa. Hiện chỉ có bản Windows x64 và macOS Apple Silicon.
+
+**Máy Windows có cần card đồ hoạ không?**<br>
+Không. Trên Windows engine chạy bằng CPU; chỉ Mac Apple Silicon được tăng tốc GPU.
+
+**Tôi có được dùng nhạc đã tách cho video của mình?**<br>
+Music Forge chỉ xử lý tệp bạn đưa vào. Quyền sử dụng bài hát gốc và các phần tách ra vẫn thuộc chủ sở hữu bản quyền - hãy chỉ dùng nhạc bạn có quyền.
+
+---
+
+## Tài liệu
+
+- [Hướng dẫn chi tiết](docs/GUIDE.vi.md): từng trang, từng tuỳ chọn và mẹo dùng
+
+---
+
+## Công cụ khác
+
+- [G-Labs Voice Studio](https://duckspace.net/voice-studio/)
+- [G-Labs Video Downloader](https://duckspace.net/video-downloader/)
+- [Suno Downloader](https://duckspace.net/suno-downloader/)
+- [G-Labs Story Machine](https://duckspace.net/story-machine/)
+- [Xem mọi ứng dụng](https://duckspace.net/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>Bạn tự chịu trách nhiệm về bản quyền của bài hát đưa vào xử lý và cách dùng kết quả. Demucs (Meta) và basic-pitch (Spotify) là dự án mã nguồn mở của chủ sở hữu tương ứng; G-Labs Music Forge không liên kết hay được họ bảo trợ.</sub>

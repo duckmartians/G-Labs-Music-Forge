@@ -1,6 +1,6 @@
-<h1 align="center">G-Labs Music Forge</h1>
+<h1 align="center">G-Labs Music Forge: Free stem splitter, MIDI and sheet music</h1>
 
-<p align="center"><b>A free desktop app that turns a song into an instrumental, stems, melody MIDI, chords/key/tempo and playable sheet music, all processed offline on your own computer.</b></p>
+<p align="center"><b>Turn a song into an instrumental, stems, melody MIDI, chords and sheet music - processed entirely on your computer.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -8,15 +8,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="G-Labs Music Forge: Download Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="G-Labs Music Forge: Download Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/music-forge/"><img alt="Website" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/music-forge/"><img alt="G-Labs Music Forge - Free stem splitter, MIDI and sheet music" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+Free app that turns a song into an instrumental, stems, melody MIDI, chords/key/tempo and playable sheet music. Analysis runs offline on your computer, no account needed.
+
+**Full guide, screenshots and videos: [duckspace.net/en/music-forge](https://duckspace.net/en/music-forge/)**
 
 ---
 
-## Install
+## Get started
 
-### Step 1 - Pick the right build for your machine
+### Download
 
 Download the latest build from **[Releases](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest)**, then choose the file that matches your machine:
 
@@ -27,7 +34,7 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 > There is **no Intel Mac build** yet. The arm64 build will not open on an Intel Mac.
 
-### Step 2 - Install
+### Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
@@ -52,97 +59,84 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 </details>
 
-### Step 3 - No account needed
+### First steps
 
-Music Forge is **free**: no plans, no license key, no sign-in. The AI models (Demucs, basic-pitch) and FFmpeg ship inside the installer, so there is no Python or FFmpeg to install and analysis works without an internet connection.
-
-The app **updates itself**: on launch it checks GitHub Releases, and the version badge lets you download the new version from inside the app. On Windows the installer runs and relaunches the app; on macOS the app closes and opens the new `.dmg` - drag the app into Applications to replace the old one, then reopen it.
-
----
-
-## First run
-
-1. **Open the app.** The engine dot in the title bar turns green when the analysis engine is ready.
-2. **Add tracks** - drag and drop or **Browse files**: audio (MP3, WAV, M4A, AAC, FLAC, OGG, OPUS, WEBM, AIFF, WMA) or MIDI (`.mid`, `.midi`). You can add many at once.
-3. **Pick what to extract** - Instrumental & vocals, Melody → MIDI, Chords, key & tempo, Sheet music; choose the sheet source and note detail.
-4. Press **Start queue** and watch each track's progress in **Analyses**.
-5. When a track is **Done**, click **Open results** to listen, play along with the chords, play the sheet, or open the folder and drag the files into your DAW.
+1. **Drop your tracks in** - Drag and drop or browse for one or more files: MP3, WAV, M4A, FLAC… or MIDI.
+2. **Pick what to extract** - Turn on what you need: instrumental &amp; vocals, melody → MIDI, chords/key/tempo and sheet music; choose the sheet source and note detail, then press Start queue.
+3. **Open the results** - Listen to each stem, follow the chords along with the music, play the sheet, or open the results folder and drag files into your DAW.
 
 ---
 
 ## Features
 
-![G-Labs Music Forge](docs/screenshots/en/cover.webp)
+Built for AI music workflows: keep the music you like, drop the lyrics you don't, and take the song's "musical DNA" to keep writing.
 
-- **Stem split & instrumental** - Demucs separates vocals / drums / bass / other. The instrumental is made by subtracting the vocals from the original, so the backing track keeps full quality. Turn on **Keep every stem** to also get drums, bass and other.
-- **Melody → MIDI** - basic-pitch transcribes the sung melody into a single lead line (`melody.mid`). A vocal-energy gate stops separation bleed from creating phantom notes where nobody sings.
-- **Sheet source & note detail** - transcribe the sheet from **Auto · Vocals · Instrumental · Full mix**, with a **Clean / Balanced / Detailed** note-detail setting that trades ornaments for readability.
-- **Chords, key & tempo** - a beat-aligned chord progression with a play-along view: the instrumental plays underneath, the sounding chord lights up, click any chord to jump there.
-- **Sheet music that plays** - MusicXML engraved in the app; a piano performs exactly the engraved notes while the current note lights up and the page follows. Playback speed 0.5-1.5× (pitch preserved) and zoom.
-- **Sevenths, transpose & capo** - the chord view names 7th, maj7 and sus chords when they are really played, and can show the progression in another key or as capo shapes (names only; the audio keeps its key).
-- **Excerpt only** - switch on **Only process an excerpt** and give a start and end time to analyze just one part of a song.
-- **Sheet to PDF** - **Export PDF** saves the engraved sheet as A4 pages.
-- **Results stay in the list** - finished analyses are listed again the next time you open the app, so you can reopen or re-run them. Re-running replaces the earlier result folder.
-- **Multi-track queue** - add many files, then **Start queue / Pause** (the current track finishes) **/ Stop** (cancels it).
-- **Re-run with current options** - tick more extractions and press ↻ on a finished track, or drag a box over several rows (Shift adds, Alt removes) and **Re-run selected**.
-- **Bring your own MIDI** - drop in a `.mid` file and the app builds the sheet and piano preview straight from it, no stem split needed.
-- **DAW-ready results** - one folder per song with MP3 instrumental/stems, `melody.mid`, quantized `sheet.mid`, `sheet.musicxml`, `chords.json` and a piano preview MP3.
-- **Local & private** - everything runs on your computer; nothing is uploaded. The network is only used to check for updates.
-- **6 languages** - English, Tiếng Việt, 简体中文, Español, العربية (right-to-left), Русский.
+### Stem split &amp; instrumental
 
----
+Separates vocals, drums, bass and other instruments with Demucs. The instrumental is made by subtracting the vocals from the original, so the music keeps its original quality; turn on "Keep every stem" to also get drums, bass and other instruments.
 
-## Pages
+<img alt="G-Labs Music Forge: Stem split &amp; instrumental" src="docs/screenshots/en/listen.webp" width="760">
 
-### 🎛 Main window - add tracks &amp; the queue
+### Melody → MIDI
 
-![Queue running](docs/screenshots/en/queue.webp)
+Transcribes the sung melody into a single lead line (`melody.mid`) with basic-pitch. A vocal-energy gate stops leftover instrument bleed from creating "ghost" notes where nobody is singing.
 
-Add tracks on the left, set **What to extract**, and the tracks land in **Analyses**. Each row shows its stage (decoding, splitting stems, transcribing melody, engraving the sheet…) and progress. From a row you can open results, open its folder, re-run it with the current options, cancel or remove it. The **Activity log** can be copied or exported, and **Settings** holds the results folder.
+### Sheet source &amp; note detail
 
-### 🎧 Listen
+Transcribe the sheet from Auto, Vocals, Instrumental or Full mix, and set note detail to Clean / Balanced / Detailed to balance ornaments against readability.
 
-![Listen](docs/screenshots/en/listen.webp)
+<img alt="G-Labs Music Forge: Sheet source &amp; note detail" src="docs/screenshots/en/main.webp" width="760">
 
-Play the instrumental, vocals and (if kept) drums, bass and other instruments, with a download button for each file and the melody piano preview.
+### Chords, key &amp; tempo
 
-### 🎸 Chords
+A beat-aligned chord progression plus key and tempo. Play it along with the instrumental: the current chord lights up, and clicking any chord jumps to that part of the song.
 
-![Chords](docs/screenshots/en/chords.webp)
+<img alt="G-Labs Music Forge: Chords, key &amp; tempo" src="docs/screenshots/en/chords.webp" width="760">
 
-Key, tempo and the beat-aligned chord progression. Press **Play along**: the instrumental plays, the chord being played lights up, and clicking any chord jumps to that part of the song.
+### Sheet music that plays itself
 
-### 🎼 Sheet music
+MusicXML is engraved right in the app. Press play and a piano performs exactly the notes on the sheet, the current note lights up and the page follows along; change the speed from 0.5× to 1.5× without changing the pitch, and zoom in or out.
 
-![Sheet music](docs/screenshots/en/sheet.webp)
+<img alt="G-Labs Music Forge: Sheet music that plays itself" src="docs/screenshots/en/sheet.webp" width="760">
 
-The engraved MusicXML score. **Play this sheet** has a piano perform exactly what's written, with speed (0.5×-1.5×) and zoom controls. The transcription is a sketch by design - treat it as a draft to refine, not a finished score.
+### Multi-track queue
 
-### 📁 Files
+Add many files at once, then Start queue / Pause (the current track finishes) / Stop. You can tick more extractions and re-run a finished track, or drag a box over several rows to re-run them all.
 
-Every output file for the track (MP3s, `melody.mid`, `sheet.mid`, `sheet.musicxml`, `chords.json`) with **Download** and **Show in folder**.
+<img alt="G-Labs Music Forge: Multi-track queue" src="docs/screenshots/en/queue.webp" width="760">
 
-### 🌐 Languages
+### DAW-ready results
 
-![Arabic (RTL)](docs/screenshots/06-rtl-arabic.png)
+One folder per song: MP3 instrumental and stems, `melody.mid`, a quantized `sheet.mid`, `sheet.musicxml`, `chords.json` and a piano preview. Saved to `Documents/G-Labs Music Forge` by default.
 
-Switch the interface language at any time; Arabic uses a full right-to-left layout.
+### Bring your own MIDI
+
+Drop in a `.mid` file and the app builds the sheet music and piano preview straight from it, no stem split needed.
 
 ---
 
-## How it works
+## Free
 
-```
-song.mp3 ──► decode ──► chords/key/tempo (chroma + Viterbi)
-                 │
-                 ├──► Demucs stem split ──► instrumental = original − vocals
-                 │
-                 └──► basic-pitch (ONNX) ──► melody.mid ──► quantize ──► sheet.musicxml
-                                                     └──► piano preview (renders the QUANTIZED
-                                                          score, so what you hear is what's engraved)
-```
+No plans, no license key, no sign-in. The stem-separation and melody-transcription models ship inside the installer together with FFmpeg, so analysis works even without an internet connection.
 
-Rap sections transcribe dense by nature; the **Clean** note detail works best there.
+- Unlimited songs
+- Offline analysis on your computer
+- No Python or FFmpeg to install
+- Checks for and installs new versions from GitHub inside the app
+
+---
+
+## Requirements and details
+
+| | |
+|---|---|
+| **Operating system** | Windows 64-bit (x64) · macOS Apple Silicon. No Intel Mac build yet. |
+| **Bundled** | AI models (Demucs, basic-pitch) and FFmpeg - nothing else to install |
+| **Acceleration** | Apple Silicon Macs split stems on the GPU (MPS); Windows runs on the CPU |
+| **Network** | Not needed for analysis; only used to check for updates |
+| **Languages** | English, Tiếng Việt, 简体中文, Español, Русский, العربية |
+| **Version** | [See the latest release on GitHub](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest) · the app updates itself |
+| **Install note** | The macOS build is unsigned: the first time, right-click the app → *Open*, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Music Forge.app"`. |
 
 ---
 
@@ -172,3 +166,53 @@ You can change the results folder in **Settings → Results folder**.
 **An update didn't install** - download the latest build manually from [Releases](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest).
 
 > You are responsible for the rights to any song you process and for how you use the results.
+
+---
+
+## FAQ
+
+**Is it really free?**<br>
+Yes. Music Forge is free, with no paid plan, no account and no license key.
+
+**Do I need an internet connection?**<br>
+Not for analysis - the AI models and FFmpeg are inside the installer. The app only goes online to check GitHub for new versions.
+
+**Are my songs uploaded anywhere?**<br>
+No. Decoding, stem separation, melody transcription and chord detection all run on your computer; results are saved to `Documents/G-Labs Music Forge` (changeable in Settings). See our [Privacy Policy](https://duckspace.net/privacy.html#en).
+
+**Is the sheet music 100% accurate?**<br>
+No. The transcription is intentionally a sketch - treat it as a draft to refine. Rap sections tend to come out very dense; the "Clean" note detail works best there.
+
+**Which formats does it export?**<br>
+MP3 (instrumental, vocals, stems), MIDI (`melody.mid`, `sheet.mid`), MusicXML (`sheet.musicxml`) and `chords.json`.
+
+**Does it run on Intel Macs?**<br>
+Not yet. Builds are available for Windows x64 and macOS Apple Silicon only.
+
+**Do I need a graphics card on Windows?**<br>
+No. On Windows the engine runs on the CPU; only Apple Silicon Macs get GPU acceleration.
+
+**Can I use the separated music in my videos?**<br>
+Music Forge only processes the files you give it. Rights to the original song and anything extracted from it stay with the copyright holder - only use music you have the rights to.
+
+---
+
+## Documentation
+
+- [Detailed guide](docs/GUIDE.md): every page, option and tip
+
+---
+
+## More tools
+
+- [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/)
+- [G-Labs Video Downloader](https://duckspace.net/en/video-downloader/)
+- [Suno Downloader](https://duckspace.net/en/suno-downloader/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [See every app](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>You are responsible for the rights to any song you process and for how you use the results. Demucs (Meta) and basic-pitch (Spotify) are open-source projects of their respective owners; G-Labs Music Forge is not affiliated with or endorsed by them.</sub>
