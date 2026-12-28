@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="G-Labs Music Forge: Download Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
   <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="G-Labs Music Forge: Download Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-intel.dmg"><img alt="G-Labs Music Forge: Download Mac Intel" src="https://img.shields.io/badge/Download-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://duckspace.net/en/music-forge/"><img alt="Website" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
@@ -31,8 +32,9 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 |---|---|---|
 | 🪟 **Windows 10/11 (64-bit)** | [`G-Labs-Music-Forge-setup.exe`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe) | Installer. The engine runs on the CPU, no graphics card needed |
 | 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | [`G-Labs-Music-Forge-mac-arm64.dmg`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg) | Stem splitting is GPU-accelerated |
+| 🍎 **Mac with Intel chip** | [`G-Labs-Music-Forge-mac-intel.dmg`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-intel.dmg) | Older Macs (before 2020), splits on the CPU |
 
-> There is **no Intel Mac build** yet. The arm64 build will not open on an Intel Mac.
+> Not sure which Mac you have? Open the Apple menu → **About This Mac**: a **Chip** line saying "Apple M…" means **arm64**, a **Processor** line saying "Intel…" means **intel**. The arm64 build will not open on an Intel Mac.
 
 ### Install
 
@@ -136,9 +138,9 @@ No plans, no license key, no sign-in. The stem-separation and melody-transcripti
 
 | | |
 |---|---|
-| **Operating system** | Windows 64-bit (x64) · macOS Apple Silicon. No Intel Mac build yet. |
+| **Operating system** | Windows 64-bit (x64) · macOS Apple Silicon · macOS Intel |
 | **Bundled** | AI models (Demucs, basic-pitch) and FFmpeg - nothing else to install |
-| **Acceleration** | Apple Silicon Macs split stems on the GPU (MPS); Windows runs on the CPU |
+| **Acceleration** | Apple Silicon Macs split stems on the GPU (MPS); Windows and Intel Macs run on the CPU |
 | **Network** | Not needed for analysis; only used to check for updates |
 | **Languages** | English, Tiếng Việt, 简体中文, Español, Русский, العربية |
 | **Version** | [See the latest release on GitHub](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest) · the app updates itself |
@@ -193,7 +195,7 @@ No. The transcription is intentionally a sketch - treat it as a draft to refine.
 MP3 (instrumental, vocals, stems), MIDI (`melody.mid`, `sheet.mid`), MusicXML (`sheet.musicxml`) and `chords.json`.
 
 **Does it run on Intel Macs?**<br>
-Not yet. Builds are available for Windows x64 and macOS Apple Silicon only.
+Yes, since version 1.0.5. Pick the **intel** file when downloading; stem splitting is slower than on Apple Silicon because it runs on the CPU.
 
 **Do I need a graphics card on Windows?**<br>
 No. On Windows the engine runs on the CPU; only Apple Silicon Macs get GPU acceleration.

@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe"><img alt="G-Labs Music Forge: Tải về Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
   <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg"><img alt="G-Labs Music Forge: Tải về Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-intel.dmg"><img alt="G-Labs Music Forge: Tải về Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://duckspace.net/music-forge/"><img alt="Trang web" src="https://img.shields.io/badge/Trang%20web-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
@@ -31,8 +32,9 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 |---|---|---|
 | 🪟 **Windows 10/11 (64-bit)** | [`G-Labs-Music-Forge-setup.exe`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-setup.exe) | Bộ cài. Engine chạy bằng CPU, không cần card đồ hoạ |
 | 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`G-Labs-Music-Forge-mac-arm64.dmg`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-arm64.dmg) | Tách stem được tăng tốc GPU |
+| 🍎 **Mac chip Intel** | [`G-Labs-Music-Forge-mac-intel.dmg`](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest/download/G-Labs-Music-Forge-mac-intel.dmg) | Mac đời cũ (trước 2020), tách stem bằng CPU |
 
-> **Chưa có bản cho Mac chip Intel.** Bản arm64 sẽ không mở được trên máy Intel.
+> Không rõ máy Mac dùng chip gì? Mở menu Apple → **About This Mac**: có dòng **Chip** ghi "Apple M…" thì tải bản **arm64**, có dòng **Processor** ghi "Intel…" thì tải bản **intel**. Bản arm64 sẽ không mở được trên máy Intel.
 
 ### Cài đặt
 
@@ -136,9 +138,9 @@ Không gói, không mã bản quyền, không đăng nhập. Mô hình tách ste
 
 | | |
 |---|---|
-| **Hệ điều hành** | Windows 64-bit (x64) · macOS Apple Silicon. Chưa có bản cho Mac Intel. |
+| **Hệ điều hành** | Windows 64-bit (x64) · macOS Apple Silicon · macOS Intel |
 | **Đã kèm sẵn** | Mô hình AI (Demucs, basic-pitch) và FFmpeg - không cần cài thêm gì |
-| **Tăng tốc** | Mac Apple Silicon tách stem bằng GPU (MPS); Windows chạy bằng CPU |
+| **Tăng tốc** | Mac Apple Silicon tách stem bằng GPU (MPS); Windows và Mac Intel chạy bằng CPU |
 | **Mạng** | Không cần cho việc phân tích; chỉ dùng để kiểm tra bản cập nhật |
 | **Ngôn ngữ** | English, Tiếng Việt, 简体中文, Español, Русский, العربية |
 | **Phiên bản** | [Xem bản mới nhất trên GitHub](https://github.com/duckmartians/G-Labs-Music-Forge/releases/latest) · ứng dụng tự cập nhật |
@@ -193,7 +195,7 @@ Không. Bản chép được làm ở mức phác thảo - hãy xem như bản n
 MP3 (nhạc không lời, vocal, stems), MIDI (`melody.mid`, `sheet.mid`), MusicXML (`sheet.musicxml`) và `chords.json`.
 
 **Mac Intel dùng được không?**<br>
-Chưa. Hiện chỉ có bản Windows x64 và macOS Apple Silicon.
+Được, từ bản 1.0.5. Chọn đúng tệp **intel** khi tải; tách stem chậm hơn máy Apple Silicon vì chạy bằng CPU.
 
 **Máy Windows có cần card đồ hoạ không?**<br>
 Không. Trên Windows engine chạy bằng CPU; chỉ Mac Apple Silicon được tăng tốc GPU.
