@@ -81,6 +81,8 @@ Tách vocal, trống, bass và nhạc cụ khác bằng Demucs. Bản nhạc kh�
 
 Chép giai điệu hát thành một bè lead (`melody.mid`) bằng basic-pitch. Bộ lọc theo năng lượng giọng hát chặn phần tiếng nhạc còn sót sau khi tách, tránh sinh nốt "ma" ở đoạn không ai hát.
 
+<img alt="G-Labs Music Forge: Giai điệu → MIDI" src="docs/screenshots/vi/midi.webp" width="760">
+
 ### Nguồn chép sheet &amp; độ chi tiết
 
 Chọn nguồn chép: Tự động, Vocal, Nhạc hoặc Cả bài; độ chi tiết nốt Gọn / Chuẩn / Chi tiết giúp cân giữa luyến láy và độ dễ đọc.
@@ -109,9 +111,13 @@ Thêm nhiều tệp một lượt rồi Bắt đầu xử lý / Tạm dừng (b�
 
 Mỗi bài một thư mục: MP3 nhạc không lời và stems, `melody.mid`, `sheet.mid` đã quantize, `sheet.musicxml`, `chords.json` và bản piano nghe thử. Mặc định lưu ở `Documents/G-Labs Music Forge`.
 
+<img alt="G-Labs Music Forge: Kết quả sẵn cho DAW" src="docs/screenshots/vi/files.webp" width="760">
+
 ### Nhập MIDI có sẵn
 
 Thả tệp `.mid` vào để ứng dụng dựng sheet nhạc và bản piano nghe thử từ chính MIDI đó, không cần tách stem.
+
+<img alt="G-Labs Music Forge: Nhập MIDI có sẵn" src="docs/screenshots/vi/own-midi.webp" width="760">
 
 ---
 

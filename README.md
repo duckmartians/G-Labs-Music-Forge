@@ -81,6 +81,8 @@ Separates vocals, drums, bass and other instruments with Demucs. The instrumenta
 
 Transcribes the sung melody into a single lead line (`melody.mid`) with basic-pitch. A vocal-energy gate stops leftover instrument bleed from creating "ghost" notes where nobody is singing.
 
+<img alt="G-Labs Music Forge: Melody → MIDI" src="docs/screenshots/en/midi.webp" width="760">
+
 ### Sheet source &amp; note detail
 
 Transcribe the sheet from Auto, Vocals, Instrumental or Full mix, and set note detail to Clean / Balanced / Detailed to balance ornaments against readability.
@@ -109,9 +111,13 @@ Add many files at once, then Start queue / Pause (the current track finishes) / 
 
 One folder per song: MP3 instrumental and stems, `melody.mid`, a quantized `sheet.mid`, `sheet.musicxml`, `chords.json` and a piano preview. Saved to `Documents/G-Labs Music Forge` by default.
 
+<img alt="G-Labs Music Forge: DAW-ready results" src="docs/screenshots/en/files.webp" width="760">
+
 ### Bring your own MIDI
 
 Drop in a `.mid` file and the app builds the sheet music and piano preview straight from it, no stem split needed.
+
+<img alt="G-Labs Music Forge: Bring your own MIDI" src="docs/screenshots/en/own-midi.webp" width="760">
 
 ---
 
